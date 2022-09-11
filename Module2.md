@@ -17,4 +17,5 @@ This lab focused on the initial set up of an Active Directory server, and on add
 * DNS resolves hostnames into IP addresses so that hosts can transmit packets across the network when the IP address is initially unknown.
 * DNS operates on Layer 7 - the application layer - of the OSI model and uses port 53 for both TCP and UDP.
 * DNS servers are arranged in a hierarchical structure, and subdivided by domain type (such as .com, .edu, or .gov). The highest level is known as Authoritative Domain servers, and can be used to resolve any domain name in their jurisdiction.
+* Types of DNS records include A, AAAA, PTR, and CNAME, among many others. A and AAAA resolve names to IPv4 and IPv6 addresses respectively. PTR records are used for inverse lookups. They resolve an address to a hostname. Finally, CNAME records are used to create aliases, basically saying that PC02 is the same thing as PC01, and that both use a particular IP address.
 > Microsoft. (2022, January 11). Domain Name System (DNS). Microsoft Docs. Retrieved September 10, 2022, from https://docs.microsoft.com/en-us/windows-server/networking/dns/dns-top <
