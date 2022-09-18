@@ -15,6 +15,18 @@ This lab was fairly straightforward. I completed initial setup for a DHCP server
 5. Create DNS A and PTR records in the DC
 6. Reboot and test all configurations
 
+## Network Configuration
+1. **nmtui** command to bring up setup wizard
+2. Edit a Configuration
+3. ens192
+4. Add IP Address - 10.0.5.3/24
+5. Add gateway - 10.0.5.2
+6. Add DNS and Domain - 10.0.5.5, natalie.local
+7. Return to the nmtui home screen and select Set System Hostname
+8. Set the hostname and return to CLI
+9. Reset the network configuration using **systemctl restart network**
+10. Check results using **ifconfig**
+
 ## Useful Linux Commands
 * ctrl + l --> Clears the CLI
 * grep --> This command allows you to search a text file for a given word, and highlights the results
