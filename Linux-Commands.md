@@ -13,3 +13,12 @@
 * sudo nmap -sV (ip) - for version and OS detection
 * sudo nmap -A (ip) - for script scanning, version, and OS detection
 * sudo nmap -p (port) (ip) - for scanning a specific port
+
+## File and Directory Commands
+* cat - to read a file
+* cd - to change directories
+* tree - to view position in the directory tree
+* ls - to see files in directory
+* mkdir - to make a new directory
+* cp (file) (destination) - to copy a file
+* grep - to search file output 
