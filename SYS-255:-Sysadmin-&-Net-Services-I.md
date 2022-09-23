@@ -6,3 +6,6 @@ Active Directories, DNS, and Domain Controllers
 CentOS Linux and the beginning of a DHCP server
 ## [Module 4](https://github.com/natalie363/tech-journals/wiki/Module4)
 Setting up DHCP
+## [Module 4.25](https://github.com/natalie363/tech-journals/wiki/Module4.25)
+Securing SSH
+## [Module 4.75](https://github.com/natalie363/tech-journals/wiki/Module4.75)
