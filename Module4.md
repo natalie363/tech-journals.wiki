@@ -20,7 +20,29 @@ To ensure the command takes effect:
 ![image](https://user-images.githubusercontent.com/112715413/192001085-b915b2d3-ea6e-4b3d-8754-5859137d5584.png)
 
 
+## Exploring DHCP in Wireshark
+### APIPA Addresses
+* APIPA stands for Automatic Private IP Addressing
+* These are addresses in the subnet 169.254.0.0/16
+* They are assigned when a host doesn't have an IP assigned manually or by DHCP
+* APIPA addresses are able to communicate on the local LAN, but not on WANS or external LANS
 
+If you see an APIPA address, and believe that you have configured DHCP correctly, there are several troubleshooting steps to take: 
+* **ipconfig /release** and **ipconfig /renew** are always a good first step
+* Check the network configuration! It never hurts to doublecheck the easy stuff
+* Ensure that your server is on and has network connectivity
+* If these steps fail, doublecheck your server configuration and (if possible) restart
+
+
+### An Example of APIPA Addresses in Wireshark
+![image](https://user-images.githubusercontent.com/112715413/192106928-c1bb7be0-42b9-4f0b-9d7a-ef01951ebeae.png)
+
+
+### DHCP Packets
+* 
+
+### A Wireshark Capture of DHCP Packets
+![image](https://user-images.githubusercontent.com/112715413/192107578-f5717dbe-acb3-4f61-8c0f-76721a34db05.png)
 
 
 
