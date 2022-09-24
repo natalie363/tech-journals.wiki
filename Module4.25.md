@@ -12,7 +12,7 @@ Allowing the root account to access a console via SSH is a large security risk. 
 ## Checking the Log
 * You can check the event log to see if the command is blocking Root login or if there have been attempted logins
 * The logs are located in the file **/var/log/secure**
-* Locate the relevant ones with the command **cat /var/log/secure | grep "not met"
+* Locate the relevant ones with the command **cat /var/log/secure | grep "not met"**
 
 
 ### A Blocked Login Shown in Log
