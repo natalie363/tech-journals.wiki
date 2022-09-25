@@ -39,10 +39,31 @@ If you see an APIPA address, and believe that you have configured DHCP correctly
 
 
 ### DHCP Packets
-* 
+* DHCP Discover Packet: This is a broadcast packet sent by the PC, attempting to locate the DHCP server in order to get an IP address 
+* DHCP Offer Packet: The DHCP server responds a unicast packet, giving a temporary IP address
+* DHCP Request Packet: The PC responds with a broadcast Request packet, asking to keep the IP address that they were offered by the server
+> * This packet is a broadcast in case there are multiple DHCP servers on the network
+> * When that occurs, the PC accepts the first address that is offered to it
+> * However, it must notify both servers as to which IP address it is accepting, so that they can both update their records accordingly
+* DHCP ACK Packet: The server responds with a unicast packet, allowing the PC to keep the address and giving other network information
 
 ### A Wireshark Capture of DHCP Packets
 ![image](https://user-images.githubusercontent.com/112715413/192107578-f5717dbe-acb3-4f61-8c0f-76721a34db05.png)
+
+### What Does DHCP Provide?
+* IP Address
+* Subnet mask
+* DHCP Server Address
+* DNS Server Address
+* Default Gateway
+* Domain Name
+* Lease Time
+
+This information is sent in the final packet of the DHCP process, the ACK packet.
+
+### A Wireshark Capture of ACK Packet Data
+![image](https://user-images.githubusercontent.com/112715413/192163106-6782580b-5b9d-4310-b37d-5ca3fdfd6b0a.png)
+
 
 
 
