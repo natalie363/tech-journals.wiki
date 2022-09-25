@@ -65,5 +65,12 @@ This information is sent in the final packet of the DHCP process, the ACK packet
 ![image](https://user-images.githubusercontent.com/112715413/192163106-6782580b-5b9d-4310-b37d-5ca3fdfd6b0a.png)
 
 
+### DHCP Relays
+* DHCP relays are used when the DHCP server is located on a different subnet than the requesting host
+* This allows there to be one server per network, instead of one per subnet
+* The router would be configured to forward the DHCP packets through to the server, or to the next-hop router
+* The DHCP server could then provide addresses for multiple subnets
 
+### Relay Section of DHCP Packet (via WireShark)
+![image](https://user-images.githubusercontent.com/112715413/192165226-007b87b1-df26-458f-a505-b888719a066d.png)
 
