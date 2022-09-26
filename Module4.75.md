@@ -1,4 +1,7 @@
 # Linux File Permissions
+
+Managing Linux file permissions is essential for confidentiality and the security of documents. File permissions should follow the principle of least privilege, which mandates that people should only have access to the files and permissions that are necessary for their job. Giving unnecessary access increases the security risk associated with the files and user account. In this assignment, I created directories and user groups, then modified the permissions for them. The following guide gives the commands to create users, directories, and groups, and to assign the permissions for each.
+
 ### Creating Users
 * **useradd (username)** - to add a user
 * **passwd (username)** - to create a password
