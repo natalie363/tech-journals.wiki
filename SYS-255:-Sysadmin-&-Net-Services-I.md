@@ -10,3 +10,7 @@ Setting up DHCP
 Securing SSH
 ## [Module 4.75](https://github.com/natalie363/tech-journals/wiki/Module4.75)
 Linux File Permissions and Groups
+## [Module 5](https://github.com/natalie363/tech-journals/wiki/Module5)
+Active Directory, Organizational Units, and Group Policy
+## [Module 6](https://github.com/natalie363/tech-journals/wiki/Module6)
+Wipe and Rebuild!
