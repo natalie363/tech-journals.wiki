@@ -1,0 +1,2 @@
+In this lab, I configured a Windows Server Core machine as a file server and added it to my DC server for ease of management. I used the **sconfig** feature to configure hostname, accounts, and networking. Remembering to first add the new server to DNS, I then joined it to the domain. On my DC, I had to add File Service tools and File Server Resource Manager Tools in order to manage the file server. I then added FS01 to Server Manager on the DC. Following that, I made some organizational units and group policies, which I'll go further into below.
+
