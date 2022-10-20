@@ -14,3 +14,5 @@ Linux File Permissions and Groups
 Active Directory, Organizational Units, and Group Policy
 ## [Module 6](https://github.com/natalie363/tech-journals/wiki/Module6)
 Wipe and Rebuild!
+## [Module 7](https://github.com/natalie363/tech-journals/wiki/Module7)
+Windows Server Core and Remote Admin Tools
