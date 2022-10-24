@@ -33,3 +33,9 @@ Floored quotient is the number that can be divided into when doing remainders. E
 * `3 <= 4` - Less than or equal to
 * `3 == 3` - Equal to
 * `3 != 5` - Not equal to
+## Boolean Data
+* Booleans can represent any data that has only two options, such as true or false. 
+* In Python, 1 and True are synonymous, as are 0 and False
+* Booleans can be used in conditional logic statements 
+* When evaluating Boolean values, it is true if both return True. Otherwise it returns false
+* Boolean data is often used in If statements or in loops
