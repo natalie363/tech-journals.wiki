@@ -39,3 +39,37 @@ Floored quotient is the number that can be divided into when doing remainders. E
 * Booleans can be used in conditional logic statements 
 * When evaluating Boolean values, it is true if both return True. Otherwise it returns false
 * Boolean data is often used in If statements or in loops
+# Variables
+Variables can hold any of the above data types. They provide a 'shell' that the data is attached to, so that it can be called later in the program.
+### A Sample Program with Variables and Various Data Types
+`# Input the data`
+
+`cupcake_dollars = int(input("Dollars per Cupcake: "))`
+
+`cupcake_cents = int(input("Cents per Cupcake: "))`
+
+`num_cupcakes = int(input("Numbers of Cupcakes: "))`
+
+
+`# all variables are currently integers`
+
+`# convert dollars to cents`
+
+`totalCents = cupcake_cents + (cupcake_dollars * 100)`
+
+
+`# calculate total cost by multiplying totalCents by num_cupcakes`
+
+`totalCost = totalCents * num_cupcakes`
+
+
+`# convert back to dollars and cents`
+
+`totalDollars = totalCost // 100`
+
+`remainingCents = totalCost % 100`
+
+
+`# print costs`
+
+`print(str(totalDollars) + " dollars and " + str(remainingCents) + " cents")`
