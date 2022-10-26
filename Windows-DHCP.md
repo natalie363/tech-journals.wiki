@@ -1,0 +1,1 @@
+In this surprise assignment, we found that the DHCP server had magically vanished! We had a time limit to rebuild it as a Windows DHCP server.
