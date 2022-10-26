@@ -19,4 +19,5 @@ Without a DHCP server, hosts cannot connect to the internet. To minimize downtim
 ## Step 3: Test
 * Run ipconfig /release and ipconfig /renew on a PC
 * If it works, you can verify by entering DHCP Server tools on the DC and looking at the address leases
-![image](https://user-images.githubusercontent.com/112715413/198111647-c749d6ed-6906-4745-9b7c-a789b116759e.png)
+![image](https://user-images.githubusercontent.com/112715413/198112517-a4090194-12af-45a3-ab9f-00b5303ea93f.png)
+
