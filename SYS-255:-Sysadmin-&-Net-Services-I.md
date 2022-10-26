@@ -17,4 +17,4 @@ Wipe and Rebuild!
 ## [Module 7](https://github.com/natalie363/tech-journals/wiki/Module7)
 Windows Server Core and Remote Admin Tools
 ## [Windows DHCP](https://github.com/natalie363/tech-journals/wiki/Windows-DHCP)
-Windows Server Core and Remote Admin Tools
+???
