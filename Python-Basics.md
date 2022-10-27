@@ -12,6 +12,13 @@ There are several data types in Python, including strings, integers, floats, and
 * `string.count(value to search for)` - Counts the number of times a specified value appears
 * `string.find(value to search for)` - Finds the first occurrence of the value
 * `string.replace(old value, new value)` - Replaces the specified value with a new value
+### F Strings
+* You can add variables to strings more neatly by using f strings
+* There are two options - putting the variable names inside or outside of the function
+* `firstname = 'John'`
+* `lastname = 'Doe'`
+* `welcome = "Hello, my name is {} {}.".format(firstname, lastname)`
+* `welcome2 = f"Hello, my name is {firstname} {lastname}."`
 ## Integers and Floats
 * Integers are whole numbers
 * Floats are decimal numbers
