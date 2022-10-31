@@ -9,3 +9,11 @@
 
 ### Sample Simple Validation Code
 ![image](https://user-images.githubusercontent.com/112715413/198346698-913aaf44-be99-458e-957f-b7323a7c1749.png)
+
+# Traceback and Error Handling with User Data
+## Try and Except codes
+Try runs the code. If it runs successfully, it ignores 'except' and continues with the program. If there is an error, it runs the 'except' code without giving a traceback error. This gives much better control, since a traceback would exit out of the program. You could technically nest try and except statements.
+
+![image](https://user-images.githubusercontent.com/112715413/199053064-4a8887d1-6a79-4827-9423-c2ad094c5c01.png)
+
+
