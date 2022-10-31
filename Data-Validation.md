@@ -12,7 +12,10 @@
 
 # Traceback and Error Handling with User Data
 ## Try and Except codes
-Try runs the code. If it runs successfully, it ignores 'except' and continues with the program. If there is an error, it runs the 'except' code without giving a traceback error. This gives much better control, since a traceback would exit out of the program. You could technically nest try and except statements.
+Try runs the code. If it runs successfully, it ignores 'except' and continues with the program. If there is an error, it runs the 'except' code without giving a traceback error. This gives much better control, since a traceback would exit out of the program. 
+* You can nest try and except statements.
+* You can have multiple 'except' statements
+* You can call a particular error within the 'except' statement in order to provide a unique response - `except(KeyboardInterrupt):`
 
 ![image](https://user-images.githubusercontent.com/112715413/199053064-4a8887d1-6a79-4827-9423-c2ad094c5c01.png)
 
