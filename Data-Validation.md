@@ -16,4 +16,11 @@ Try runs the code. If it runs successfully, it ignores 'except' and continues wi
 
 ![image](https://user-images.githubusercontent.com/112715413/199053064-4a8887d1-6a79-4827-9423-c2ad094c5c01.png)
 
+## Exception Keyword
+* You can use the keyword **Exception** to list the error
+* `except Exception as e:` - this code takes the error when it occurs and stores it to the variable 'e'
+* The program will continue running, while providing the user or programmer with necessary information
+![image](https://user-images.githubusercontent.com/112715413/199055175-ab24acc5-fc8a-45f5-9175-17670dce92e4.png)
+
+
 
