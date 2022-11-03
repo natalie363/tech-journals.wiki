@@ -6,6 +6,7 @@
 * Keys and values are separated by colons
 * Key-value pairs are separated by commas
 * Order does not matter in dictionaries, therefore they cannot be sliced or manipulated by index position
+* Dictionaries are a mutable data type
 * Example: `PID = {'hair':'brown', 'height':'5"8'', 'name':'John Doe'}`
 ## Functions to use with Dictionaries
 * Use loops along with `keys()`, `values()`, and `items()` to return list-like values
