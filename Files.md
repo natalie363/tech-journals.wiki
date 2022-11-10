@@ -17,8 +17,10 @@
 ## Appending to Files
 * Can read the file, then use an if statement to find out if file exists - if the file content is not equal to  null, then you should append, if it is null, then you can write
 * If it exists, you want to append
-> **f.write('filename', 'a')
+> * **f = open('filename', 'a')**
+> * **f.write('Text to Append')**
 * If not, you can write to it without overwriting anything
-> **f.write('filename', 'w')
+> * **f = open('filename', 'w')**
+> * **f.write('Text to Write')**
 
 
